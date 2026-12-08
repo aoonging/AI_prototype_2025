@@ -9,5 +9,5 @@ app = Flask(__name__)
 def helloworld():
     return "Hello, World! Krittaya"
 
-if __name__ == "_main_":   # run code 
-    app.run(host='0.0.0.0',debug=True,port=5002) #host='0.0.0.0' = run on internet ,port=5001 (port บน server เหมือนประตู) / localhost รันบนเครื่องเรายังไม่ใช่ internet
+if __name__ == "__main__":
+    app.run(host='0.0.0.0', debug=False, port=5002) #host='0.0.0.0' = run on internet ,port=5001 (port บน server เหมือนประตู) / localhost รันบนเครื่องเรายังไม่ใช่ internet
